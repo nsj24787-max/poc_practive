@@ -1,0 +1,7 @@
+# Office 임시 잠금 파일
+~$*
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
