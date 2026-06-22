@@ -105,4 +105,4 @@ kaggle datasets download -d blastchar/telco-customer-churn
 
 ## 관련 문서
 
-- [데이터셋 안내](dataset-guide.md) — Telco Churn 데이터가 어떤 데이터인지 설명
+- [Telco 데이터셋 안내](telco-churn-dataset-guide.md) — Telco Churn 데이터가 어떤 데이터인지 설명

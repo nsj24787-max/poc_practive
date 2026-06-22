@@ -113,6 +113,8 @@ df['TotalCharges'] = pd.to_numeric(df['TotalCharges'], errors='coerce')
 df['TotalCharges'].fillna(0, inplace=True)  # 또는 dropna()로 제거
 ```
 
+`fillna(0)`에서 0을 채우는 이유는 해당 행들이 `tenure=0`인 신규 가입 고객이라 누적 요금이 아직 발생하지 않아 0이 자연스럽기 때문이다. 다른 데이터셋에서는 이 가정이 성립하지 않을 수 있으므로 맥락을 먼저 확인하고 적용한다.
+
 이 처리를 빠뜨리면 이후 모델 학습 단계에서 예상치 못한 에러가 터진다.
 
 ---
