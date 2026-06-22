@@ -20,14 +20,17 @@
   (원본 파일명 `WA_Fn-UseC_-Telco-Customer-Churn.csv` → `telco_churn.csv`로 변경.)
 - 다운로드 절차는 데이터 가이드 문서에 안내한다.
 
-## 3. 산출물 (4종)
+## 3. 산출물 (5종)
 
 | 산출물 | 경로 | 내용 |
 |---|---|---|
 | 연습 노트북(스캐폴드) | `xgboost/xgboost_deep_dive.ipynb` | 마크다운 설명은 완성, 코드 셀은 `# TODO` 힌트 주석만. 사용자가 코드를 직접 채움 |
 | 정답 노트북 | `xgboost/xgboost_deep_dive_answer.ipynb` | 코드 셀까지 완성된 대조용 레퍼런스 |
 | 데이터 폴더 | `xgboost/data/` | 사용자가 받은 `telco_churn.csv`를 두는 위치 |
-| 데이터 가이드 | `docs/guide/telco-churn-dataset-guide.md` | 기존 `dataset-guide.md`와 동일한 친절한 한글 해설체 |
+| 데이터 가이드 | `docs/guide/telco-churn-dataset-guide.md` | 기존 `dataset-guide.md`와 동일한 친절한 한글 해설체. Telco Churn 데이터 설명 |
+| 캐글 다운로드 가이드 | `docs/guide/kaggle-download-guide.md` | 캐글 가입부터 다운로드·압축해제·파일 배치까지 초보자용 단계별 안내. 웹 UI 방식(기본) + API 방식(참고) 둘 다 |
+
+> 데이터 가이드는 "받는 법" 절에서 캐글 다운로드 가이드를 링크로 연결한다.
 
 폴더는 **자기완결형**으로 한다. 노트북은 자기 폴더(`xgboost/`) 기준 상대경로 `data/telco_churn.csv`로 데이터를 읽는다.
 
