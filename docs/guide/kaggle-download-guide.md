@@ -47,6 +47,8 @@ df = pd.read_csv('data/telco_churn.csv')
 df.head()
 ```
 
+> 참고. 위 경로는 노트북이 `xgboost/` 폴더 안에서 실행된다는 전제다. 노트북 파일(`*.ipynb`)과 `data/` 폴더가 모두 `xgboost/` 안에 나란히 있어서, 노트북 위치 기준으로는 `data/telco_churn.csv` 가 맞다. 만약 저장소 루트에서 실행하면 `FileNotFoundError` 가 뜰 수 있으니, 그럴 때는 Jupyter Lab 왼쪽 파일 탐색기에서 `xgboost/` 폴더로 이동한 뒤 노트북을 열면 된다.
+
 ---
 
 ## 3. 방법 B — Kaggle API (참고, 명령줄 익숙해진 뒤)
@@ -101,6 +103,6 @@ kaggle datasets download -d blastchar/telco-customer-churn
 
 ---
 
-### 관련 문서
+## 관련 문서
 
 - [데이터셋 안내](dataset-guide.md) — Telco Churn 데이터가 어떤 데이터인지 설명
